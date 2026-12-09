@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+    <title>crazy circle</title>
+    <style> body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: rgb(224, 123, 205);
+}
+.clock{
+    width: 200px;
+    height: 200px;
+    border: 8px solid white;
+    border-radius: 50%;
+    position: relative;
+}
+.hand{
+    position: absolute;
+    width: 50%;
+    height: 3px;
+    background: indigo;
+    color: chartreuse;
+    top: 50%;
+    transform-origin: 100%;
+    animation: rotate 60s linear infinite;
+}
+@keyframes rotate{
+    from{transform: rotate(0deg);}
+    to{transform: rotate(360deg);}
+}
+     </style>
+</head>
+<body>
+ <div class="clock">
+ <div class="hand"></div>   
+</body>
+</html>
